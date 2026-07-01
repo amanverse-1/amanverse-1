@@ -73,10 +73,10 @@ Professional business website for AC repair and maintenance services with bookin
 
 ### 📫 Let's Connect
 
-- **Email:** [Your Email]
-- **LinkedIn:** [Your LinkedIn]
+- **Email:** [amanverse006@gmail.com]
+- **LinkedIn:** [https://www.linkedin.com/in/mohd-aman-2b8708318]
 - **Portfolio:** [Your Portfolio Link]
-- **Twitter/X:** [Optional]
+- **Twitter/X:** [https://x.com/MohdAman236652/]
 
 ---
 
